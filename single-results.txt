@@ -1,0 +1,24 @@
+TEST1 edge 1 IR=4106 PC=0002 R1=0006 R2=0000 R3=0000 R4=0000 R5=0000 R6=0000 R7=0000 Mem4=0000
+TEST1 edge 2 IR=4205 PC=0004 R1=0006 R2=0005 R3=0000 R4=0000 R5=0000 R6=0000 R7=0000 Mem4=0000
+TEST1 edge 3 IR=0328 PC=0006 R1=0006 R2=0005 R3=000B R4=0000 R5=0000 R6=0000 R7=0000 Mem4=0000
+TEST1 edge 4 IR=0C28 PC=0008 R1=0006 R2=0005 R3=000B R4=0001 R5=0000 R6=0000 R7=0000 Mem4=0000
+TEST1 edge 5 IR=1528 PC=000A R1=0006 R2=0005 R3=000B R4=0001 R5=0004 R6=0000 R7=0000 Mem4=0000
+TEST1 edge 6 IR=1E28 PC=000C R1=0006 R2=0005 R3=000B R4=0001 R5=0004 R6=0007 R7=0000 Mem4=0000
+TEST1 edge 7 IR=5B04 PC=000E R1=0006 R2=0005 R3=000B R4=0001 R5=0004 R6=0007 R7=0000 Mem4=000B
+TEST1 edge 8 IR=5704 PC=0010 R1=0006 R2=0005 R3=000B R4=0001 R5=0004 R6=0007 R7=000B Mem4=000B
+TEST2 iteration 1 edge 7 sum=0001 index=0001 nextPC=0006
+TEST2 iteration 2 edge 11 sum=0003 index=0002 nextPC=0006
+TEST2 iteration 3 edge 15 sum=0006 index=0003 nextPC=0006
+TEST2 iteration 4 edge 19 sum=000A index=0004 nextPC=0006
+TEST2 iteration 5 edge 23 sum=000F index=0005 nextPC=0006
+TEST2 iteration 6 edge 27 sum=0015 index=0006 nextPC=0006
+TEST2 iteration 7 edge 31 sum=001C index=0007 nextPC=0006
+TEST2 iteration 8 edge 35 sum=0024 index=0008 nextPC=0006
+TEST2 iteration 9 edge 39 sum=002D index=0009 nextPC=0006
+TEST2 iteration 10 edge 43 sum=0037 index=000A nextPC=000E
+TEST2 PASS: result edge44; loops=10 taken=9 untaken=1; Mem[15]=0037; DONE PC=0010 stable
+CONTROL all32 opcodes PASS
+ALU 6486 edge/random cases PASS
+EXTRA signed ADDI/SLT, zero-extended ANDI, full16-bit word RAM, forward JMP, NOP PASS
+PC wrap, signed targets, taken/untaken select PASS
+PASS 13071 assertions on actual Logisim Evolution 4.1.0 circuits.

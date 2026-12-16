@@ -1,0 +1,5 @@
+Input1 PASS: 40 edges to complete 8 instructions; DONE stable after three 5-cycle iterations.
+Input2 PASS: 220 edges for 44 instructions; store occurs edge 219; 10 loop iterations, 9 taken and 1 untaken BNE.
+Shared padded input1 PASS: 11 instructions through LW writeback, exactly 55 cycles.
+Shared padded input2 PASS: 107 instructions through SW completion, exactly 535 cycles; store occurs cycle 534.
+PASS 1216 assertions in Logisim Evolution 4.1.0.
